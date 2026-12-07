@@ -1,0 +1,11 @@
+streamlit>=1.40
+requests>=2.32
+pandas>=2.2
+openai>=1.60
+pypdf>=5
+beautifulsoup4>=4.12
+openpyxl>=3.1
+
+python-docx>=1.1
+
+youtube-transcript-api>=1.2,<2
